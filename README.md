@@ -54,12 +54,15 @@
 ## Мат модель
 ### Проверка гипотезы
 Проверка по Уэлчу, p-value < 0.05
+### p-value = 0.0134
 ### Проверка на устойчивость
 Проверка по продуктам:\
 - Возврат средств ✅ 
 - Дебетовые продукты  ✅
 - Обеспечительные меры ✅
 - Кредитные продукты для ФЛ ✅
+
+![alt text](grafics/boxplots.png)
 
 ---
 ## Выводы и рекомендации
@@ -81,5 +84,5 @@
 ![alt text](grafics/complicated.png)
 ![alt text](grafics/podval.png)
 ![alt text](grafics/full_matrix.png)
+![alt text](grafics/matmodel.png)
 
-<https://t.me/vbgrayonmesta>
